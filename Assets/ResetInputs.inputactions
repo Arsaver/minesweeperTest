@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "ResetInputs",
+    "maps": [
+        {
+            "name": "Reset",
+            "id": "2eef1637-ed6c-470f-9953-b8d1212935e9",
+            "actions": [
+                {
+                    "name": "Reset",
+                    "type": "Button",
+                    "id": "b2fbd010-a463-41b8-be99-becf4de3ffa7",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "54160f7e-7ea0-445f-940f-847a520b8453",
+                    "path": "<Keyboard>/r",
+                    "interactions": "Press",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Reset",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
